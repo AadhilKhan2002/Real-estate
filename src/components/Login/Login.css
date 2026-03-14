@@ -1,0 +1,172 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Poppins",sans-serif;
+}
+
+/* Background */
+
+.login-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+background:linear-gradient(120deg,#1e3c72,#2a5298);
+background-size:400% 400%;
+animation:gradientBG 12s ease infinite;
+}
+
+/* Animated background */
+
+@keyframes gradientBG{
+0%{
+background-position:0% 50%;
+}
+50%{
+background-position:100% 50%;
+}
+100%{
+background-position:0% 50%;
+}
+}
+
+/* Login Card */
+
+.login-form{
+width:100%;
+max-width:420px;
+padding:40px;
+border-radius:18px;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+box-shadow:0 10px 40px rgba(0,0,0,0.4);
+text-align:center;
+color:white;
+animation:fadeUp 1s ease;
+}
+
+/* Card animation */
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.login-form h2{
+margin-bottom:25px;
+font-size:28px;
+letter-spacing:1px;
+}
+
+/* Inputs */
+
+.form-group{
+margin-bottom:20px;
+}
+
+.form-group input{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+outline:none;
+font-size:15px;
+transition:all 0.3s ease;
+}
+
+/* Input focus effect */
+
+.form-group input:focus{
+transform:scale(1.05);
+box-shadow:0 0 12px rgba(255,255,255,0.8);
+}
+
+/* Button */
+
+.login-btn{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+background:linear-gradient(45deg,#ffb347,#ffcc33);
+color:black;
+font-weight:600;
+font-size:16px;
+cursor:pointer;
+transition:all 0.3s ease;
+}
+
+/* Button hover */
+
+.login-btn:hover{
+transform:scale(1.05);
+background:linear-gradient(45deg,#ffd700,#ffb347);
+box-shadow:0 6px 20px rgba(255,215,0,0.5);
+}
+
+.login-btn:disabled{
+opacity:0.7;
+cursor:not-allowed;
+}
+
+/* Register text */
+
+.login-form p{
+margin-top:20px;
+font-size:14px;
+}
+
+.login-form span{
+color:#ffd700;
+font-weight:600;
+}
+
+.login-form span:hover{
+text-decoration:underline;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width:768px){
+
+.login-form{
+padding:30px;
+}
+
+.login-form h2{
+font-size:24px;
+}
+
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:480px){
+
+.login-form{
+padding:25px;
+border-radius:14px;
+}
+
+.login-form h2{
+font-size:22px;
+}
+
+.form-group input{
+padding:12px;
+}
+
+.login-btn{
+padding:12px;
+font-size:15px;
+}
+
+}

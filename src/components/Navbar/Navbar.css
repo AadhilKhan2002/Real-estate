@@ -1,0 +1,145 @@
+/* Navbar */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 60px;
+  background:linear-gradient(120deg,#1f2937,#1f2937,#0555e9);
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 4px 20px rgba(0,0,0,0.15);
+  animation:navbarSlide 0.6s ease;
+}
+
+/* ================= LOGO ================= */
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  cursor:pointer;
+  transition:transform .3s;
+
+}
+
+.logo:hover{
+  transform:scale(1.05);
+}
+
+.logo-icon{
+  font-size:26px;
+}
+
+.logo-text{
+  font-size:30px;
+  font-weight:600;
+  color:rgb(243, 243, 248);
+  letter-spacing:1px;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ================= NAV LINKS ================= */
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:white;
+  font-size:16px;
+  font-weight:500;
+  position:relative;
+}
+
+/* Underline animation */
+
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  width:0%;
+  height:2px;
+  background:white;
+  left:0;
+  bottom:-6px;
+  transition:.3s;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+/* Logout Button */
+
+.logout-btn{
+  padding:7px 16px;
+  border:none;
+  border-radius:6px;
+  background:#ef4444;
+  color:white;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.logout-btn:hover{
+  background:#dc2626;
+  transform:translateY(-2px);
+}
+
+/* Hamburger */
+
+.hamburger{
+  display:none;
+  font-size:26px;
+  cursor:pointer;
+}
+
+/* Navbar Animation */
+
+@keyframes navbarSlide{
+  from{
+    opacity:0;
+    transform:translateY(-30px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:768px){
+
+  .navbar{
+    padding:16px 25px;
+  }
+
+  .hamburger{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:70px;
+    left:0;
+    width:100%;
+    background:#4f46e5;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+    padding:25px 0;
+    transform:translateY(-150%);
+    transition:0.4s ease;
+  }
+
+  .nav-links.active{
+    transform:translateY(0);
+  }
+
+}

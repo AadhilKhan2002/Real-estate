@@ -1,0 +1,128 @@
+/* General Layout */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background:linear-gradient(120deg,#1e3c72,#2a5298);
+  font-family: "Poppins", sans-serif;
+  animation: bgFadeIn 1.5s ease-in-out;
+}
+
+/* Smooth Gradient Background Animation */
+@keyframes bgFadeIn {
+  from {
+    opacity: 0;
+    background-position: 0% 50%;
+  }
+  to {
+    opacity: 1;
+    background-position: 100% 50%;
+  }
+}
+
+/* Registration Box */
+.register-form {
+  background: #fff;
+  padding: 2.5rem 3rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 380px;
+  text-align: center;
+  transform: translateY(20px);
+  animation: slideUp 0.8s ease forwards;
+}
+
+/* Entrance Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Title */
+.register-form h2 {
+  margin-bottom: 20px;
+  color: #ff7b00;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* Form Fields */
+.form-group {
+  margin-bottom: 15px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1.5px solid #932626;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #ff8a00;
+  box-shadow: 0 0 8px rgba(255, 138, 0, 0.3);
+  outline: auto;
+  transform: scale(1.02);
+}
+
+/* Button Styling */
+.register-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #ff8a00, #ffb700);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.register-btn:hover {
+  background: linear-gradient(90deg, #ff9f00, #ffc300);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(255, 136, 0, 0.4);
+}
+
+/* Login Link */
+.login-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-link span {
+  color: #ff7b00;
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.login-link span:hover {
+  color: #ff9f00;
+}
+
+/* Subtle Floating Animation for the Box */
+.register-form:hover {
+  animation: float 0.s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}

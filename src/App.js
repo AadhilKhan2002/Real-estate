@@ -1,25 +1,37 @@
-import logo from './logo.svg';
+import { BrowserRouter, Routes, Route} from 'react-router-dom';
+import Navbar from './components/Navbar/Navbar';
+import Home from './components/Home/Home';
+import Register from './components/Register/Register';
+import VerifyOtp from './components/VerifyOtp/VerifyOtp';
+import Login from './components/Login/Login';
+import ForgotPassword from './components/ForgotPassword/ForgotPassword';
+import About from './components/About/About'
+import Blogs from './components/Blogs/Blogs'
+import AdminDash from './components/AdminDash/AdminDash';
+import AgentDashbord from './components/AgentDashbord/AgentDashbord'
 import './App.css';
+import AddAgentDetails from './components/AddAgentDetails/AddAgentDetails';
+import Footer from './components/Footer/Footer';
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About/>}/>
+        <Route path="/blogs" element={<Blogs/>}/>
+        <Route path="/register" element={<Register />} />
+        <Route path="/verify-otp" element={<VerifyOtp />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/admindashbord" element={< AdminDash/>}/>
+        <Route path="/agentdashboard" element={<AgentDashbord/>}/>
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+        <Route path="/addagent" element={<AddAgentDetails />} />
+      </Routes>
+      <Footer />
+    </BrowserRouter>
   );
-}
+};
 
 export default App;
